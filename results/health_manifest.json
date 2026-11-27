@@ -1,0 +1,132 @@
+{
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "glum": "3.4.1",
+    "openpyxl": "3.1.5",
+    "matplotlib": "3.11.2"
+  },
+  "seed": 20260910,
+  "file_sha256": {
+    "Dataset of health insurance portfolio.xlsx": "2bd9ffced5198a48a2d9fc1a19ad748b20c7c038896ba627a147412cec03836b"
+  },
+  "dataset": "386vmj2tbk v4",
+  "period": 2019,
+  "cohort": "individual S/P; positive exposure; recorded tenure <= age + 1",
+  "split": [
+    37664,
+    9439
+  ],
+  "split_unit": "ID_policy",
+  "features": [
+    "age",
+    "tenure",
+    "type_product",
+    "distribution_channel"
+  ],
+  "family": "Tweedie",
+  "power": 1.5,
+  "link": "log",
+  "response": "cost_kEUR / exposure_time",
+  "sample_weight": "exposure_time",
+  "final_glm_alpha": 0,
+  "workflows_executed": [
+    "WF1",
+    "WF2",
+    "WF3",
+    "WF3H",
+    "WF4"
+  ],
+  "a2_cv_alpha": 0.0003936275180059652,
+  "tree_minimum": "5% of training exposure",
+  "neural_hidden": 4,
+  "neural_penalty": 0.0001,
+  "neural_maxiter": 300,
+  "neural_iterations": 300,
+  "wf4_design": {
+    "baseline_workflow": "WF1",
+    "conventional_columns": 10,
+    "embedding_columns": 4,
+    "joint_refit": true,
+    "augmented_rank": 15,
+    "baseline_training_deviance": 1.6689486584841584,
+    "training_deviance": 1.6421188520876613
+  },
+  "neural_converged": false,
+  "neural_gradient_check_error": 2.3564028311438704e-07,
+  "final_glm_score_max": {
+    "WF1": 1.2283796451143862e-12,
+    "WF2": 2.4139438536248184e-12,
+    "WF3": 4.6711700721349996e-12,
+    "WF3H": 1.842827275373649e-12,
+    "WF4": 1.4605426722322731e-12
+  },
+  "cuts": {
+    "WF1": {
+      "age": [
+        17.0,
+        35.0,
+        45.0,
+        60.0
+      ],
+      "tenure": [
+        1.7987679671457906,
+        6.2121834360027375,
+        16.084873374401095
+      ]
+    },
+    "WF2": {
+      "age": [
+        7.0,
+        17.0,
+        28.0,
+        35.0,
+        39.0,
+        45.0,
+        52.0,
+        60.0,
+        70.0
+      ],
+      "tenure": [
+        0.4188911704312115,
+        1.7987679671457906,
+        3.167693360711841,
+        6.2121834360027375,
+        10.33264887063655,
+        16.084873374401095,
+        23.419575633127995
+      ]
+    },
+    "WF3": {
+      "age": [
+        15.5,
+        27.5,
+        57.5,
+        63.5
+      ],
+      "tenure": [
+        0.0013689253935660506,
+        14.917180013689254,
+        21.901437371663242,
+        24.917180013689254
+      ]
+    },
+    "WF3H": {
+      "age": [
+        18.0,
+        30.0,
+        45.0,
+        60.0
+      ],
+      "tenure": [
+        1.0,
+        5.0,
+        10.0,
+        20.0
+      ]
+    }
+  }
+}

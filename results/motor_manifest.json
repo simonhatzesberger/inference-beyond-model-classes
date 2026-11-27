@@ -1,0 +1,49 @@
+{
+  "python": "3.12.10",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "glum": "3.4.1",
+    "rdata": "1.1.0",
+    "matplotlib": "3.11.2"
+  },
+  "seed": 20260910,
+  "file_sha256": {
+    "freMTPL2freq.rda": "82c8598513d9fa78226b6c7d271a9940eca4b8083e9e32320a75d377bdfe15a3",
+    "motor_text-embedding-3-small_256.npz": "07456df324ded40c956929761da2859d24cc4443144f1c899287b1880a56af4a"
+  },
+  "split": [
+    542753,
+    135238
+  ],
+  "workflows_executed": [
+    "WF1",
+    "WF2",
+    "WF3",
+    "WF3H",
+    "WF4"
+  ],
+  "family": "Poisson",
+  "link": "log",
+  "tree_minimum": "5% of training exposure",
+  "final_glm_alpha": 0,
+  "gini_ties": "aggregate equal predicted rates before integration",
+  "wf4_design": {
+    "baseline_workflow": "WF1",
+    "conventional_columns": 50,
+    "embedding_columns": 256,
+    "joint_refit": true,
+    "augmented_rank": 307,
+    "baseline_training_deviance": 0.45935546239591335,
+    "training_deviance": 0.4504571413741203
+  },
+  "final_glm_score_max": {
+    "WF1": 2.643964119446637e-15,
+    "WF2": 1.661912260055785e-12,
+    "WF3": 3.2860555640380315e-11,
+    "WF3H": 8.334751918231601e-15,
+    "WF4": 9.872319354641052e-14
+  }
+}

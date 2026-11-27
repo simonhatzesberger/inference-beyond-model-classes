@@ -1,0 +1,8 @@
+# normalise text line endings across Windows, macOS and Linux
+* text=auto
+
+# never touch binaries
+*.pdf binary
+*.npz binary
+*.rda binary
+*.png binary

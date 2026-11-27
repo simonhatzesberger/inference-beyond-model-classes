@@ -1,0 +1,17 @@
+# data and embeddings: downloaded by the notebook, embeddings via the GitHub release
+data/
+
+# secrets
+.env
+.env.*
+
+# environments and caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# logs
+*.log
+
+# reference PDFs: kept privately, not redistributed
+references/*.pdf

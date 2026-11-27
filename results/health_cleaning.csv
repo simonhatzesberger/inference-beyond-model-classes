@@ -1,0 +1,5 @@
+stage,rows,positive_cost_rows,exposure,cost_eur
+Selected before cleaning,48599,36499,45370.18961187,27934523.75210000
+Excluded: zero exposure,1492,29,0.00000000,5072.89210000
+Excluded next: tenure > age + 1,4,3,4.00000000,2664.22980000
+Retained,47103,36467,45366.18961187,27926786.63020000
