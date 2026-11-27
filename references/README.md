@@ -37,6 +37,7 @@ marked "not cited" are background for the notebooks.
 | Wüthrich and Merz (2023) | `Wuthrich2023` | Preprocessing of freMTPL2freq; open access |
 | Devriendt et al. (2021) | `Devriendt2021` | Penalised band merging (WF2) |
 | Frees, Meyers and Cummings (2011) | `Frees2011` | Ordered Lorenz curve and Gini index used in the notebooks; not cited in the article |
+| Ebers (2025) | `Ebers2025` | Breadth of the AI-system definition (his Section III.6): no threshold for autonomy, adaptiveness not required |
 
 `CASdatasets` supplies the motor data. The health companion uses the
 [Spanish health portfolio, version 4](https://data.mendeley.com/datasets/386vmj2tbk/4)
